@@ -4,6 +4,7 @@ import { useAudio } from './hooks/useAudio';
 import { LoadingScreen } from './components/LoadingScreen';
 import { UIOverlay } from './components/UIOverlay';
 import { SceneManager } from './scenes/SceneManager';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
   const {
@@ -81,6 +82,9 @@ export default function App() {
           onTriggerClickSound={triggerClick}
         />
       )}
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
