@@ -1,0 +1,6 @@
+{
+  "name": "The Last Seed",
+  "description": "An award-winning cinematic 3D storytelling web experience following the journey of The Last Seed across six immersive chapters from Earth's ruin to planetary rebirth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
